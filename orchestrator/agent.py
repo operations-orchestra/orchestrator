@@ -12,7 +12,7 @@ import urllib.request
 from dataclasses import asdict, dataclass, field
 from typing import Literal, Optional, Protocol
 
-from aggregator import RecordStore
+from record import RecordStore
 
 from .confidence import Settings, learned_counts, score, verdict
 from .recall import kinds_of

@@ -12,7 +12,7 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass, field
 from typing import Any, Optional
 
-from aggregator import IncidentView, RecordStore, StoredEntry
+from record import IncidentView, RecordStore, StoredEntry
 
 from .recall import candidates
 
