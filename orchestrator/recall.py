@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Optional
 
-from aggregator import RecordStore, StoredEntry
+from record import RecordStore, StoredEntry
 
 GENERIC = {"shift_note"}            # every incident has logbook notes; they do not characterise a symptom
 QUALIFIERS = ("result", "value", "flag", "state")

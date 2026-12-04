@@ -12,7 +12,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from aggregator import RecordStore
+from record import RecordStore
 
 from .recall import incident_parts, incident_symptoms, kinds_of, signature
 
